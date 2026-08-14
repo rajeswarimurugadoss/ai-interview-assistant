@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Interview Assistant</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🤖 AI Interview Assistant</h1>
+
+        <p>
+            Practice technical interviews with AI and improve your answers.
+        </p>
+
+
+        <!-- Interview Setup -->
+
+        <div class="setup-box">
+
+            <h2>🎯 Start Your Interview</h2>
+
+            <label for="role">Select Job Role</label>
+
+            <select id="role">
+
+                <option value="Java Developer">
+                    Java Developer
+                </option>
+
+                <option value="Python Developer">
+                    Python Developer
+                </option>
+
+                <option value="Full Stack Developer">
+                    Full Stack Developer
+                </option>
+
+                <option value="Software Developer">
+                    Software Developer
+                </option>
+
+            </select>
+
+
+            <label for="difficulty">Select Difficulty</label>
+
+            <select id="difficulty">
+
+                <option value="Beginner">
+                    Beginner
+                </option>
+
+                <option value="Intermediate">
+                    Intermediate
+                </option>
+
+                <option value="Advanced">
+                    Advanced
+                </option>
+
+            </select>
+
+
+            <button id="startBtn">
+                🚀 Start Interview
+            </button>
+
+        </div>
+
+
+        <!-- Interview Area -->
+
+        <div class="interview-box" id="interviewBox">
+
+            <div class="progress">
+
+                <span id="questionNumber">
+                    Question 1
+                </span>
+
+            </div>
+
+
+            <div class="question-card">
+
+                <h3>🤖 Interviewer</h3>
+
+                <p id="interviewQuestion">
+                    Your interview question will appear here.
+                </p>
+
+            </div>
+
+
+            <textarea
+                id="answer"
+                placeholder="Type your answer here..."
+            ></textarea>
+
+
+            <button id="submitBtn">
+                Submit Answer
+            </button>
+
+
+            <!-- Evaluation -->
+
+            <div id="evaluation">
+
+                <h3>📊 AI Evaluation</h3>
+
+                <p id="feedback">
+                    Your feedback will appear here.
+                </p>
+
+                <p id="score">
+                    Score: -
+                </p>
+
+            </div>
+
+
+            <button id="nextBtn">
+                ➡️ Next Question
+            </button>
+
+        </div>
+
+
+        <!-- Final Result -->
+
+        <div class="result-box" id="resultBox">
+
+            <h2>🎉 Interview Completed!</h2>
+
+            <p id="finalScore">
+                Your final score will appear here.
+            </p>
+
+            <p id="finalFeedback">
+                Your overall feedback will appear here.
+            </p>
+
+            <button id="restartBtn">
+                🔄 Start New Interview
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
